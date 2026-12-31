@@ -1,0 +1,8 @@
+config,k_bits,v_bits,compression_ratio,ppl,delta_ppl
+FP16 (Baseline),16,16,1.0,10.1569,0.0
+Hybrid K4(ch) / V4(tok),4,4,4.0,10.3677,0.2109
+Hybrid K4(ch) / V3(tok),4,3,4.57,10.6743,0.5175
+Hybrid K4(ch) / V2(tok),4,2,5.33,13.615,3.4581
+Hybrid K3(ch) / V3(tok),3,3,5.33,11.5781,1.4213
+Hybrid K3(ch) / V2(tok),3,2,6.4,16.3492,6.1924
+Hybrid K2(ch) / V2(tok),2,2,8.0,225.9537,215.7968

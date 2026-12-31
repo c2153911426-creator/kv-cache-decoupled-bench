@@ -1,0 +1,31 @@
+method,depth_pct,accuracy,hits,trials
+FP16 (1x),10,1.0,3,3
+FP16 (1x),30,1.0,3,3
+FP16 (1x),50,1.0,3,3
+FP16 (1x),70,1.0,3,3
+FP16 (1x),90,1.0,3,3
+Hybrid K4(ch)/V4(tok) (4x),10,1.0,3,3
+Hybrid K4(ch)/V4(tok) (4x),30,1.0,3,3
+Hybrid K4(ch)/V4(tok) (4x),50,1.0,3,3
+Hybrid K4(ch)/V4(tok) (4x),70,1.0,3,3
+Hybrid K4(ch)/V4(tok) (4x),90,1.0,3,3
+Hybrid K4(ch)/V2(tok) (5.3x),10,1.0,3,3
+Hybrid K4(ch)/V2(tok) (5.3x),30,1.0,3,3
+Hybrid K4(ch)/V2(tok) (5.3x),50,1.0,3,3
+Hybrid K4(ch)/V2(tok) (5.3x),70,1.0,3,3
+Hybrid K4(ch)/V2(tok) (5.3x),90,1.0,3,3
+Per-Token K4/V4 (4x),10,0.0,0,3
+Per-Token K4/V4 (4x),30,0.0,0,3
+Per-Token K4/V4 (4x),50,0.0,0,3
+Per-Token K4/V4 (4x),70,0.0,0,3
+Per-Token K4/V4 (4x),90,0.0,0,3
+Sink+Window 50% (2x),10,0.0,0,3
+Sink+Window 50% (2x),30,0.0,0,3
+Sink+Window 50% (2x),50,0.3333,1,3
+Sink+Window 50% (2x),70,1.0,3,3
+Sink+Window 50% (2x),90,1.0,3,3
+Sink+Window 25% (4x),10,0.0,0,3
+Sink+Window 25% (4x),30,0.0,0,3
+Sink+Window 25% (4x),50,0.0,0,3
+Sink+Window 25% (4x),70,0.0,0,3
+Sink+Window 25% (4x),90,1.0,3,3

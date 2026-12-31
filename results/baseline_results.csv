@@ -1,0 +1,5 @@
+seq_len,decode_tokens,prefill_ms,decode_tps_cached,decode_tps_nocache,speedup_vs_nocache,kv_cache_theory_mb,kv_cache_actual_mb,peak_vram_mb,peak_delta_mb
+512,64,71.71,33.31,11.13,2.99,14.0,14.0,3137.83,164.12
+1024,64,150.41,34.13,,,28.0,28.0,3301.46,327.75
+2048,64,515.58,35.97,,,56.0,56.0,3646.43,672.72
+4096,64,1101.68,32.0,,,112.0,112.0,4285.73,1312.0
